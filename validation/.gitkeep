@@ -1,0 +1,3 @@
+# Validation proof directory
+# Each task creates a subdirectory: TASK-001/, TASK-002/, etc.
+# Contains: screenshot.png, console.log, network.log

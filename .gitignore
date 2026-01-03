@@ -1,0 +1,19 @@
+# Validation proof files (can be large)
+validation/*/screenshot.png
+validation/*/console.log
+validation/*/network.log
+
+# But keep the directory structure
+!validation/.gitkeep
+!validation/*/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Dependencies (if this becomes a package)
+node_modules/
